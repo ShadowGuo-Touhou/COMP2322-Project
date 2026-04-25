@@ -25,3 +25,14 @@ IP: 127.0.0.1 | Time: [2026-04-25 22:31:50] | File: /assets/gif/1 (15).gif | Sta
 IP: 127.0.0.1 | Time: [2026-04-25 22:31:54] | File: /assets/gif/1 (15).gif | Status: 304 | Cached
 IP: 127.0.0.1 | Time: [2026-04-25 22:31:56] | File: /assets/gif/1 (15).gif | Status: 304 | Cached
 IP: 127.0.0.1 | Time: [2026-04-25 22:32:57] | File: /assets/gif/1 (16).gif | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 22:51:58] | File: Unknown | Status: 400 | Bad request
+IP: 127.0.0.1 | Time: [2026-04-25 22:54:29] | File: Unknown | Status: 400 | Bad request
+IP: 127.0.0.1 | Time: [2026-04-25 23:00:02] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 23:01:41] | File: /a | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 23:02:34] | File: /assets/gif/ | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 23:06:35] | File: P:\PolyU\2025 Sem 2\COMP2322\Project\assets/gif/1 | Status: 404 | Does not exist
+IP: 127.0.0.1 | Time: [2026-04-25 23:14:51] | File: /assets/gif/1 (21).gif | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 23:15:55] | File: /assets/gif/1 (21).gif | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 23:15:55] | File: /favicon.ico | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 23:16:06] | File: /assets/gif/1 (21).gif | Status: 304 | Cached
+IP: 127.0.0.1 | Time: [2026-04-25 23:16:06] | File: /favicon.ico | Status: 403 | Forbidden

@@ -95,7 +95,7 @@ def Handleconnection(conn:socket.socket, address:tuple):
             path = os.path.join(CWD, request["path"].strip('/'))
             alive = "keep-alive" if request['headers'].get('connection') == 'keep-alive' else "close"
 
-            print(request)
+            # print(request)
             # Check if requested file exists
 
             # If requested nothing or the assets folder
