@@ -1,3 +1,27 @@
-IP: 127.0.0.1 | Time: [2026-04-25 21:53:05] | File: /assets/gif/ | Status: 200 | Directory listed
-IP: 127.0.0.1 | Time: [2026-04-25 21:53:18] | File: /assets/gif/ | Status: 200 | Directory listed
-IP: 127.0.0.1 | Time: [2026-04-25 21:53:23] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:20:27] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:20:33] | File: /server.log | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 22:21:04] | File: /server.log | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 22:21:54] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:06] | File: /server.log | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:13] | File: /server.lo | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:18] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:19] | File: /assets/image/ | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:20] | File: /assets/image/流汗黄豆.jpg | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:24] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:22:27] | File: /v | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:24:37] | File: / | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:24:40] | File: / | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:24:41] | File: / | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:24:44] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:25:53] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:25:57] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:26:02] | File: /assets/gif/ | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:26:06] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:26:08] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:26:12] | File: /ab | Status: 403 | Forbidden
+IP: 127.0.0.1 | Time: [2026-04-25 22:31:42] | File: /assets | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:31:49] | File: /assets/gif/ | Status: 200 | Directory listed
+IP: 127.0.0.1 | Time: [2026-04-25 22:31:50] | File: /assets/gif/1 (15).gif | Status: 200 | File served
+IP: 127.0.0.1 | Time: [2026-04-25 22:31:54] | File: /assets/gif/1 (15).gif | Status: 304 | Cached
+IP: 127.0.0.1 | Time: [2026-04-25 22:31:56] | File: /assets/gif/1 (15).gif | Status: 304 | Cached
+IP: 127.0.0.1 | Time: [2026-04-25 22:32:57] | File: /assets/gif/1 (16).gif | Status: 200 | File served

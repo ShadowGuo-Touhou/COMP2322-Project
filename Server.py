@@ -27,6 +27,7 @@ MAX_CONN = 50
 KEEPALIVETTL = 10.0
 CWD = os.getcwd()
 LOG_FILE = "server.log"
+ASSETS_DIR = os.path.abspath(os.path.join(os.getcwd(), "assets"))
 log_lock = threading.Lock()
 
 def Mainloop():
@@ -84,8 +85,8 @@ def Handleconnection(conn:socket.socket, address:tuple):
                 conn.sendall(error_response(400))
                 write_log(address[0], "Unknown", 400, "Bad request")
                 return
-            # check file trasversal
-            if '..' in request['path']:
+            # check file trasversal, highly unlike to trigger, because browers automatically deletes file trasvaersal attempts such as /../../, only using self constructed request or /.../.../ can trigger this exception.
+            if not is_safe_path(request['path']):
                 conn.sendall(error_response(403))
                 write_log(address[0], request['path'], 403, "Forbidden")
                 return
@@ -237,6 +238,16 @@ def parse_request(raw_data: bytes):
         "body": body_part
     }
 
+# Check if the requested item is under assets/
+def is_safe_path(requested_path):
+    target_path = os.path.abspath(os.path.join(CWD, requested_path.strip('/')))
+    # Check if the request is the cwd for convenience
+    if target_path == CWD:
+        return 1
+    # Check if request is uder assets
+    print(ASSETS_DIR, target_path, os.path.commonpath([ASSETS_DIR, target_path]), os.path.commonpath([ASSETS_DIR, target_path]) == ASSETS_DIR)
+    return os.path.commonpath([ASSETS_DIR, target_path]) == ASSETS_DIR
+
 # Create pre-defined error response.
 def error_response(status_code):
 
@@ -292,18 +303,19 @@ def createHTML(local_dir_path, request_path="/", keep_alive=0):
             <ul>
             """
 
+    # Read all items under dir and make a href path for them
     for item in os.listdir(local_dir_path):
         item_local_path = os.path.join(local_dir_path, item)
-        # make the path a href one
+        # make the system path a href one
         href_path = request_path.rstrip('/') + '/' + item
-        
+        # Determine if the item is a file or dir
         if os.path.isdir(item_local_path):
             html += f'<li><a href="{href_path}/">{item}/</a></li>\n'
         else:
             html += f'<li><a href="{href_path}">{item}</a></li>\n'
 
     html += """</ul>
-            <hr><center>Comp2322 Web Server</center>
+            <hr><center>Hey, do I know you?</center>
             </body>
             </html>
             """
