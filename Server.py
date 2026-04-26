@@ -1,5 +1,6 @@
 import socket
 from concurrent.futures import ThreadPoolExecutor
+import sys
 import threading
 import os
 from datetime import datetime, timezone
@@ -25,10 +26,20 @@ PORT = 8008
 BUFSIZE = 4096
 MAX_CONN = 50
 KEEPALIVETTL = 10.0
-CWD = os.getcwd()
+
+path = os.path.realpath(sys.argv[0]).split('\\')
+path=path[:-1]
+filepath = path[0]
+for dir in path[1:]:
+    filepath = os.path.join(filepath+'\\',dir)
+
+CWD = filepath
+print(CWD)
 LOG_FILE = "server.log"
-ASSETS_DIR = os.path.abspath(os.path.join(os.getcwd(), "assets"))
+ASSETS_DIR = os.path.abspath(os.path.join(CWD, "assets"))
 log_lock = threading.Lock()
+
+
 
 def Mainloop():
     # create a main socket
@@ -245,7 +256,8 @@ def is_safe_path(requested_path):
     if target_path == CWD:
         return 1
     # Check if request is uder assets
-    print(ASSETS_DIR, target_path, os.path.commonpath([ASSETS_DIR, target_path]), os.path.commonpath([ASSETS_DIR, target_path]) == ASSETS_DIR)
+    # print(ASSETS_DIR, target_path, os.path.commonpath([ASSETS_DIR, target_path]), os.path.commonpath([ASSETS_DIR, target_path]) == ASSETS_DIR)
+    # print(1)
     return os.path.commonpath([ASSETS_DIR, target_path]) == ASSETS_DIR
 
 # Create pre-defined error response.
