@@ -297,9 +297,12 @@ def write_log(client_ip, requested_file, status_code, txt:None):
     log_entry = f"IP: {client_ip} | Time: [{access_time}] | File: {requested_file} | Status: {status_code} | {txt}\n"
     # This log_lock is configured for multi threading to prevent race condition 
     # only one thread can write at a time
-    with log_lock:
-        with open(LOG_FILE, "a", encoding="utf-8") as f:
-            f.write(log_entry)
+    try:
+        with log_lock:
+            with open(LOG_FILE, "a", encoding="utf-8") as f:
+                f.write(log_entry)
+    except Exception as e:
+        print(f"Cannot write server log due to: {e}")
 
 # Create a html page based on the items exists in /assets
 def createHTML(local_dir_path, request_path="/", keep_alive=0):
